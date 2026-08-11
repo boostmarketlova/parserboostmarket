@@ -1,0 +1,2519 @@
+{
+  "service_url": "https://kingboost.net/destiny-boost/raids/pantheon-carry/",
+  "collected_at": "2026-08-11T11:19:49.626161Z",
+  "option_groups": [
+    {
+      "id": "group_0",
+      "title": "COMPLETION METHOD",
+      "type": "radio",
+      "items": [
+        {
+          "id": "cb-109152-242595",
+          "value": "242595",
+          "type": "radio",
+          "label": "Recovery (Piloted)",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": true
+        },
+        {
+          "id": "cb-109152-242596",
+          "value": "242596",
+          "type": "radio",
+          "label": "Sherpa (Selfplay)",
+          "visible_price_text": "€2.90",
+          "calculated_price": {
+            "amount": 50.0,
+            "prefix": "%"
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "group_1",
+      "title": "CHOOSE YOUR PLATFORM",
+      "type": "radio",
+      "items": [
+        {
+          "id": "cb-17903-46751",
+          "value": "46751",
+          "type": "radio",
+          "label": "PC (Steam)",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": true
+        },
+        {
+          "id": "cb-17903-258345",
+          "value": "258345",
+          "type": "radio",
+          "label": "PC (Epic Games)",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17903-46752",
+          "value": "46752",
+          "type": "radio",
+          "label": "PlayStation",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17903-46753",
+          "value": "46753",
+          "type": "radio",
+          "label": "XBOX",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "group_2",
+      "title": "PANTHEON",
+      "type": "radio",
+      "items": [
+        {
+          "id": "cb-17905-251931",
+          "value": "251931",
+          "type": "radio",
+          "label": "Calus Resplendent (Normal)",
+          "visible_price_text": "€5.70",
+          "calculated_price": {
+            "amount": 5.7,
+            "prefix": "+"
+          },
+          "default": true
+        },
+        {
+          "id": "cb-17905-251930",
+          "value": "251930",
+          "type": "radio",
+          "label": "Morgeth Surpassing (Normal)",
+          "visible_price_text": "€8.90",
+          "calculated_price": {
+            "amount": 8.9,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-253630",
+          "value": "253630",
+          "type": "radio",
+          "label": "Insurrection Prime Revolutionary (Normal)",
+          "visible_price_text": "€10.80",
+          "calculated_price": {
+            "amount": 10.8,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-251932",
+          "value": "251932",
+          "type": "radio",
+          "label": "All 3 Pantheons (Normal)",
+          "visible_price_text": "€23.60",
+          "calculated_price": {
+            "amount": 23.6,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-251934",
+          "value": "251934",
+          "type": "radio",
+          "label": "Calus Resplendent (Flawless)",
+          "visible_price_text": "€13.90",
+          "calculated_price": {
+            "amount": 13.9,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-251933",
+          "value": "251933",
+          "type": "radio",
+          "label": "Morgeth Surpassing (Flawless)",
+          "visible_price_text": "€19.80",
+          "calculated_price": {
+            "amount": 19.8,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-253631",
+          "value": "253631",
+          "type": "radio",
+          "label": "Insurrection Prime Revolutionary (Flawless)",
+          "visible_price_text": "€26.80",
+          "calculated_price": {
+            "amount": 26.8,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-17905-251973",
+          "value": "251973",
+          "type": "radio",
+          "label": "All 3 Pantheons (Flawless)",
+          "visible_price_text": "€58.80",
+          "calculated_price": {
+            "amount": 58.8,
+            "prefix": "+"
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "group_3",
+      "title": "FEATS",
+      "type": "checkbox",
+      "items": [
+        {
+          "id": "cb-111888-251935",
+          "value": "251935",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251940",
+          "value": "251940",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251945",
+          "value": "251945",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253455",
+          "value": "253455",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253460",
+          "value": "253460",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253465",
+          "value": "253465",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254073",
+          "value": "254073",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254074",
+          "value": "254074",
+          "type": "checkbox",
+          "label": "Phase Race",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251936",
+          "value": "251936",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251941",
+          "value": "251941",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251946",
+          "value": "251946",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253456",
+          "value": "253456",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253461",
+          "value": "253461",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253466",
+          "value": "253466",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254075",
+          "value": "254075",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254076",
+          "value": "254076",
+          "type": "checkbox",
+          "label": "Cutthroat Combat",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251937",
+          "value": "251937",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251942",
+          "value": "251942",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251947",
+          "value": "251947",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253457",
+          "value": "253457",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253462",
+          "value": "253462",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253467",
+          "value": "253467",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254077",
+          "value": "254077",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254078",
+          "value": "254078",
+          "type": "checkbox",
+          "label": "Battalions",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251938",
+          "value": "251938",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251943",
+          "value": "251943",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€0.70",
+          "calculated_price": {
+            "amount": 0.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251948",
+          "value": "251948",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253458",
+          "value": "253458",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253463",
+          "value": "253463",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253468",
+          "value": "253468",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254079",
+          "value": "254079",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€2.30",
+          "calculated_price": {
+            "amount": 2.3,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254080",
+          "value": "254080",
+          "type": "checkbox",
+          "label": "Token Limit",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251939",
+          "value": "251939",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251944",
+          "value": "251944",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-251949",
+          "value": "251949",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253459",
+          "value": "253459",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253464",
+          "value": "253464",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€1.50",
+          "calculated_price": {
+            "amount": 1.5,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-253469",
+          "value": "253469",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€12.70",
+          "calculated_price": {
+            "amount": 12.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254081",
+          "value": "254081",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€4.70",
+          "calculated_price": {
+            "amount": 4.7,
+            "prefix": "+"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-111888-254082",
+          "value": "254082",
+          "type": "checkbox",
+          "label": "Challenge Encounter",
+          "visible_price_text": "€3.10",
+          "calculated_price": {
+            "amount": 3.1,
+            "prefix": "+"
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "group_4",
+      "title": "START PRIORITY & COMPLETION SPEED",
+      "type": "radio",
+      "items": [
+        {
+          "id": "cb-109155-242597",
+          "value": "242597",
+          "type": "radio",
+          "label": "Normal",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": true
+        },
+        {
+          "id": "cb-109155-242598",
+          "value": "242598",
+          "type": "radio",
+          "label": "Express",
+          "visible_price_text": "€1.16",
+          "calculated_price": {
+            "amount": 20.0,
+            "prefix": "M"
+          },
+          "default": false
+        },
+        {
+          "id": "cb-109155-242599",
+          "value": "242599",
+          "type": "radio",
+          "label": "Super Express",
+          "visible_price_text": "€2.32",
+          "calculated_price": {
+            "amount": 40.0,
+            "prefix": "M"
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "group_5",
+      "title": "D2 ADDITIONAL OPTIONS",
+      "type": "checkbox",
+      "items": [
+        {
+          "id": "cb-111889-251950",
+          "value": "251950",
+          "type": "checkbox",
+          "label": "I have Cross Save enabled",
+          "visible_price_text": "FREE",
+          "calculated_price": {
+            "amount": 0.0,
+            "prefix": "+"
+          },
+          "default": false
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "timestamp": "2026-08-11T11:20:27.688000Z",
+      "group": "COMPLETION METHOD",
+      "option_label": "Recovery (Piloted)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-109152-242595\").first\n    - locator resolved to <input checked type=\"radio\" value=\"242595\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-option-id=\"27\" name=\"option[109152]\" id=\"cb-109152-242595\" data-price-prefix=\"+\" data-is-default=\"true\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"13676\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:20:57.702469Z",
+      "group": "COMPLETION METHOD",
+      "option_label": "Sherpa (Selfplay)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-109152-242596\").first\n    - locator resolved to <input type=\"radio\" value=\"242596\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" data-option-id=\"27\" name=\"option[109152]\" id=\"cb-109152-242596\" data-price-prefix=\"%\" data-price-num=\"50.0000\" data-master-option-id=\"0\" data-option-value-id=\"13675\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:21:27.729853Z",
+      "group": "CHOOSE YOUR PLATFORM",
+      "option_label": "PC (Steam)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17903-46751\").first\n    - locator resolved to <input checked type=\"radio\" value=\"46751\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" id=\"cb-17903-46751\" data-option-id=\"90\" name=\"option[17903]\" data-price-prefix=\"+\" data-is-default=\"true\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"7291\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:21:57.755707Z",
+      "group": "CHOOSE YOUR PLATFORM",
+      "option_label": "PC (Epic Games)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17903-258345\").first\n    - locator resolved to <input type=\"radio\" value=\"258345\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" data-option-id=\"90\" name=\"option[17903]\" id=\"cb-17903-258345\" data-price-prefix=\"+\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"7292\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:22:27.771781Z",
+      "group": "CHOOSE YOUR PLATFORM",
+      "option_label": "PlayStation",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17903-46752\").first\n    - locator resolved to <input type=\"radio\" value=\"46752\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" id=\"cb-17903-46752\" data-option-id=\"90\" name=\"option[17903]\" data-price-prefix=\"+\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"552\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:22:57.799232Z",
+      "group": "CHOOSE YOUR PLATFORM",
+      "option_label": "XBOX",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17903-46753\").first\n    - locator resolved to <input type=\"radio\" value=\"46753\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" id=\"cb-17903-46753\" data-option-id=\"90\" name=\"option[17903]\" data-price-prefix=\"+\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"553\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:23:27.826751Z",
+      "group": "PANTHEON",
+      "option_label": "Calus Resplendent (Normal)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251931\").first\n    - locator resolved to <input checked type=\"radio\" value=\"251931\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" name=\"option[17905]\" id=\"cb-17905-251931\" data-option-id=\"997\" data-price-prefix=\"+\" data-is-default=\"true\" data-price-num=\"5.7000\" data-master-option-id=\"0\" data-option-value-id=\"38317\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:23:57.848952Z",
+      "group": "PANTHEON",
+      "option_label": "Morgeth Surpassing (Normal)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251930\").first\n    - locator resolved to <input type=\"radio\" value=\"251930\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-251930\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"8.9000\" data-master-option-id=\"0\" data-option-value-id=\"38318\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:24:27.867130Z",
+      "group": "PANTHEON",
+      "option_label": "Insurrection Prime Revolutionary (Normal)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-253630\").first\n    - locator resolved to <input type=\"radio\" value=\"253630\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-253630\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"10.8000\" data-master-option-id=\"0\" data-option-value-id=\"38847\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:24:57.890230Z",
+      "group": "PANTHEON",
+      "option_label": "All 3 Pantheons (Normal)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251932\").first\n    - locator resolved to <input type=\"radio\" value=\"251932\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-251932\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"23.6000\" data-master-option-id=\"0\" data-option-value-id=\"38319\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:25:27.903769Z",
+      "group": "PANTHEON",
+      "option_label": "Calus Resplendent (Flawless)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251934\").first\n    - locator resolved to <input type=\"radio\" value=\"251934\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-251934\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"13.9000\" data-master-option-id=\"0\" data-option-value-id=\"38320\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:25:57.926920Z",
+      "group": "PANTHEON",
+      "option_label": "Morgeth Surpassing (Flawless)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251933\").first\n    - locator resolved to <input type=\"radio\" value=\"251933\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-251933\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"19.8000\" data-master-option-id=\"0\" data-option-value-id=\"38321\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:26:27.952804Z",
+      "group": "PANTHEON",
+      "option_label": "Insurrection Prime Revolutionary (Flawless)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-253631\").first\n    - locator resolved to <input type=\"radio\" value=\"253631\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-253631\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"26.8000\" data-master-option-id=\"0\" data-option-value-id=\"38848\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:26:57.990682Z",
+      "group": "PANTHEON",
+      "option_label": "All 3 Pantheons (Flawless)",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-17905-251973\").first\n    - locator resolved to <input type=\"radio\" value=\"251973\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" name=\"option[17905]\" id=\"cb-17905-251973\" data-option-id=\"997\" data-price-prefix=\"+\" data-price-num=\"58.8000\" data-master-option-id=\"0\" data-option-value-id=\"38323\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:27:28.034771Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251935\").first\n    - locator resolved to <input value=\"251935\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251935\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38318\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:27:58.079169Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251940\").first\n    - locator resolved to <input value=\"251940\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251940\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38317\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:28:28.105513Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251945\").first\n    - locator resolved to <input value=\"251945\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251945\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38319\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:28:58.123515Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253455\").first\n    - locator resolved to <input value=\"253455\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253455\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38320\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:29:28.139921Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253460\").first\n    - locator resolved to <input value=\"253460\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253460\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38321\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:29:58.162938Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253465\").first\n    - locator resolved to <input value=\"253465\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253465\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38323\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:30:28.178952Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254073\").first\n    - locator resolved to <input value=\"254073\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254073\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38847\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:30:58.189587Z",
+      "group": "FEATS",
+      "option_label": "Phase Race",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254074\").first\n    - locator resolved to <input value=\"254074\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254074\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20718\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38848\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:31:28.210822Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251936\").first\n    - locator resolved to <input value=\"251936\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251936\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38318\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:31:58.236564Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251941\").first\n    - locator resolved to <input value=\"251941\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251941\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38317\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:32:28.262478Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251946\").first\n    - locator resolved to <input value=\"251946\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251946\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38319\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:32:58.286961Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253456\").first\n    - locator resolved to <input value=\"253456\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253456\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38320\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:33:28.321826Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253461\").first\n    - locator resolved to <input value=\"253461\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253461\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38321\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:33:58.333653Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253466\").first\n    - locator resolved to <input value=\"253466\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253466\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38323\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:34:28.354083Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254075\").first\n    - locator resolved to <input value=\"254075\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254075\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38847\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:34:58.379520Z",
+      "group": "FEATS",
+      "option_label": "Cutthroat Combat",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254076\").first\n    - locator resolved to <input value=\"254076\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254076\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20719\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38848\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:35:28.401150Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251937\").first\n    - locator resolved to <input value=\"251937\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251937\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38318\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:35:58.416940Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251942\").first\n    - locator resolved to <input value=\"251942\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251942\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38317\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:36:28.442226Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251947\").first\n    - locator resolved to <input value=\"251947\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251947\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38319\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:36:58.460905Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253457\").first\n    - locator resolved to <input value=\"253457\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253457\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38320\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:37:28.488173Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253462\").first\n    - locator resolved to <input value=\"253462\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253462\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38321\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:37:58.514573Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253467\").first\n    - locator resolved to <input value=\"253467\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253467\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38323\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:38:28.528964Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254077\").first\n    - locator resolved to <input value=\"254077\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254077\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38847\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:38:58.548963Z",
+      "group": "FEATS",
+      "option_label": "Battalions",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254078\").first\n    - locator resolved to <input value=\"254078\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254078\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20720\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38848\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:39:28.562490Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251938\").first\n    - locator resolved to <input value=\"251938\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251938\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38318\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:39:58.577755Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251943\").first\n    - locator resolved to <input value=\"251943\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251943\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"0.7000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38317\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:40:28.609656Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251948\").first\n    - locator resolved to <input value=\"251948\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251948\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38319\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:40:58.640847Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253458\").first\n    - locator resolved to <input value=\"253458\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253458\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38320\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:41:28.664791Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253463\").first\n    - locator resolved to <input value=\"253463\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253463\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38321\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:41:58.697919Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253468\").first\n    - locator resolved to <input value=\"253468\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253468\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38323\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:42:28.735627Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254079\").first\n    - locator resolved to <input value=\"254079\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254079\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"2.3000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38847\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:42:58.778088Z",
+      "group": "FEATS",
+      "option_label": "Token Limit",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254080\").first\n    - locator resolved to <input value=\"254080\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254080\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20721\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38848\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:43:28.813291Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251939\").first\n    - locator resolved to <input value=\"251939\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251939\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38318\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:43:58.851000Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251944\").first\n    - locator resolved to <input value=\"251944\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251944\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38317\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:44:28.873824Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-251949\").first\n    - locator resolved to <input value=\"251949\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-251949\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38319\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:44:58.900825Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253459\").first\n    - locator resolved to <input value=\"253459\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253459\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38320\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:45:28.919152Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253464\").first\n    - locator resolved to <input value=\"253464\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253464\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"1.5000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38321\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:45:58.948111Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-253469\").first\n    - locator resolved to <input value=\"253469\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-253469\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"12.7000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38323\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    57 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:46:28.971146Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254081\").first\n    - locator resolved to <input value=\"254081\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254081\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"4.7000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38847\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:46:58.997790Z",
+      "group": "FEATS",
+      "option_label": "Challenge Encounter",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111888-254082\").first\n    - locator resolved to <input value=\"254082\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" id=\"cb-111888-254082\" data-option-id=\"1805\" data-price-prefix=\"+\" name=\"option[111888][]\" data-price-num=\"3.1000\" data-master-option-id=\"997\" data-option-value-id=\"20722\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"38848\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:47:29.028832Z",
+      "group": "START PRIORITY & COMPLETION SPEED",
+      "option_label": "Normal",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-109155-242597\").first\n    - locator resolved to <input checked type=\"radio\" value=\"242597\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-option-id=\"686\" name=\"option[109155]\" id=\"cb-109155-242597\" data-price-prefix=\"+\" data-is-default=\"true\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"7824\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:47:59.048441Z",
+      "group": "START PRIORITY & COMPLETION SPEED",
+      "option_label": "Express",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-109155-242598\").first\n    - locator resolved to <input type=\"radio\" value=\"242598\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" data-option-id=\"686\" name=\"option[109155]\" id=\"cb-109155-242598\" data-price-prefix=\"M\" data-price-num=\"20.0000\" data-master-option-id=\"0\" data-option-value-id=\"7825\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:48:29.081697Z",
+      "group": "START PRIORITY & COMPLETION SPEED",
+      "option_label": "Super Express",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-109155-242599\").first\n    - locator resolved to <input type=\"radio\" value=\"242599\" data-eta-type=\"\" autocomplete=\"off\" data-eta-value=\"0\" data-is-default=\"\" data-option-id=\"686\" name=\"option[109155]\" id=\"cb-109155-242599\" data-price-prefix=\"M\" data-price-num=\"40.0000\" data-master-option-id=\"0\" data-option-value-id=\"7826\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    },
+    {
+      "timestamp": "2026-08-11T11:48:59.116046Z",
+      "group": "D2 ADDITIONAL OPTIONS",
+      "option_label": "I have Cross Save enabled",
+      "action": "error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#cb-111889-251950\").first\n    - locator resolved to <input value=\"251950\" type=\"checkbox\" data-eta-type=\"\" data-eta-value=\"0\" data-option-id=\"512\" id=\"cb-111889-251950\" data-price-prefix=\"+\" name=\"option[111889][]\" data-price-num=\"0.0000\" data-master-option-id=\"0\" data-option-value-id=\"18843\" data-slot-discount-enabled=\"0\" data-master-option-value-id=\"0\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+      "before_total": "Total\n€5.79\nCashback\n€0.00",
+      "after_total": null,
+      "parsed_before": {
+        "currency": "€",
+        "amount": 5.79
+      },
+      "parsed_after": null
+    }
+  ],
+  "xhr_responses": [
+    {
+      "timestamp": "2026-08-11T11:19:51.468213Z",
+      "url": "https://kingboost.net/index.php?route=api/product/getPopularProductsByCategoryId&category_id=67",
+      "status": 301,
+      "request_method": "GET",
+      "error": "Response.text: Response body is unavailable for redirect responses"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.469924Z",
+      "url": "https://kingboost.net/index.php?route=api/product/getPopularProductsByCategoryId&category_id=67",
+      "status": 301,
+      "request_method": "GET",
+      "error": "Response.text: Response body is unavailable for redirect responses"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.507369Z",
+      "url": "https://kingboost.net/assets/img/account-page/chevron-sharp.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg viewBox=\"0 0 13 8\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path\n        d=\"M0.279718 0.280511C0.100492 0.460438 -0.000139267 0.704051 -0.000139278 0.958012C-0.000139289 1.21197 0.100491 1.45559 0.279718 1.63551L5.68872 7.05551C5.78654 7.15395 5.90474 7.22977 6.035 7.27762C6.16527 7.32548 6.30443 7.34422 6.44272 7.33251C6.57199 7.33581 6.70058 7.31267 6.8206 7.26452C6.94063 7.21638 7.04956 7.14423 7.14072 7.05251L12.5507 1.63451C12.7296 1.45463 12.8301 1.21123 12.8301 0.957512C1"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.520480Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/new_images/arrow-down.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"22\" height=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.5 8.25L11 13.75L16.5 8.25\" stroke=\"#676767\" stroke-width=\"2.35714\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.521752Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/basket-filled.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"15\" height=\"14\" viewBox=\"0 0 15 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13.6383 7.78175L14.8591 2.41C14.8803 2.31917 14.8806 2.22472 14.8601 2.13375C14.8395 2.04278 14.7986 1.95766 14.7404 1.88478C14.6822 1.8119 14.6082 1.75317 14.524 1.71299C14.4399 1.67281 14.3477 1.65223 14.2544 1.65281H4.11123L3.87852 0.495421C3.85022 0.35468 3.77374 0.228209 3.66224 0.137787C3.55074 0.0473637 3.4112 -0.00135188 3.26765 2.85511e-05H0.617037C0.453389 2.85511e-05 0.296443 0.06"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.522900Z",
+      "url": "https://kingboost.net/catalog/view/javascript/img/telegram-flat-blue.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"15\" height=\"12\" viewBox=\"0 0 15 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0.992189 5.15021C4.8678 3.46206 7.45153 2.34909 8.7434 1.81129C12.4362 0.275795 13.2026 0.0091135 13.7032 7.87216e-05C13.8133 -0.00168669 14.0583 0.0255212 14.2183 0.154812C14.3512 0.263852 14.3886 0.411317 14.4073 0.514853C14.4239 0.618286 14.4467 0.854021 14.428 1.03804C14.2287 3.13992 13.3626 8.24052 12.9222 10.5948C12.7374 11.5909 12.3698 11.9248 12.0146 11.9574C11.242 12.0285 10.6563 11"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.523846Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/show-more.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7.08338 3H5.33336C4.71451 3 4.12102 3.24584 3.68343 3.68343C3.24584 4.12102 3 4.71451 3 5.33336L3 7.08338C3 7.70222 3.24584 8.29572 3.68343 8.73331C4.12102 9.1709 4.71451 9.41674 5.33336 9.41674H7.08338C7.70222 9.41674 8.29572 9.1709 8.73331 8.73331C9.1709 8.29572 9.41674 7.70222 9.41674 7.08338V5.33336C9.41674 4.71451 9.1709 4.12102 8.73331 3.68343C8.29572 3.24584 7.70222 3 7.08338 3Z\" fill"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.525084Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/arrow-left.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"6\" viewBox=\"0 0 12 6\">\n  <path fill=\"#000\" d=\"M0.137 2.658l3.03-2.3A0.47 0.47 0 0 1 3.8 1.43L1.88 2.5H11.1a0.47 0.47 0 1 1 0 0.94H1.88l1.92 1.07a0.47 0.47 0 1 1-0.633 0.73l-3.03-2.3a0.47 0.47 0 0 1 0-0.742z\"/>\n</svg>"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.526444Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/arrow-left-white.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"9\" viewBox=\"0 0 18 9\"><path fill=\"#FFF\" d=\"M.206 3.987l.001-.001L3.88.212a.703.703 0 01.992.995L2.406 3.78h15.028a.702.702 0 01.001 1.404H2.406l2.466 2.453a.703.703 0 01-.992.995L.207 5.025v-.001a.701.701 0 010-1.037z\"/></svg>"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.527703Z",
+      "url": "https://kingboost.net/assets/img/product-page/support.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"19.165\" height=\"20\" viewbox=\"0 0 19.165 20\">\n    <g id=\"_24-hours-support\" transform=\"translate(-10.368)\">\n        <path id=\"Path_89\" d=\"M64.894 216.831a1.308 1.308 0 0 0-1.308 1.308l-.471 2.831.471 2.6a1.308 1.308 0 0 0 2.616 0v-5.429a1.308 1.308 0 0 0-1.308-1.31z\" class=\"cls-1\" style=\"fill:#5f6c75\" transform=\"translate(-50.624 -208.105)\"/>\n        <path id=\"Path_90\" d=\"M58.145 224.727a1.307 1.307 0 0 1-1.911-1.16l-.779-3.139.779-2.289a1.307 1.307 "
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.528986Z",
+      "url": "https://kingboost.net/assets/img/product-page/hot-offer.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17.365\" height=\"20\" viewbox=\"0 0 17.365 20\">\n    <path fill=\"#fff\" d=\"M9.59 21.928a5.1 5.1 0 0 1 .4-5.86A9.336 9.336 0 0 0 11.4 12.8a3.834 3.834 0 0 1 .529 2.94 7.419 7.419 0 0 0 1.617-5.556 9.594 9.594 0 0 1 3 11.74c10.789-6.1 2.684-15.238 1.273-16.267.47 1.029.56 2.771-.391 3.616-1.608-6.1-5.585-7.349-5.585-7.349.47 3.145-1.7 6.585-3.8 9.155a6.8 6.8 0 0 0-.812-3.32c-.15 2.282-1.891 4.141-2.363 6.423-.639 3.091.478 5.355 4.722 7.746z\" transform=\"tr"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.530294Z",
+      "url": "https://kingboost.net/assets/img/product-page/cheaper.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"11.248\" height=\"20\" viewbox=\"0 0 11.248 20\">\n    <path fill=\"#fff\" d=\"M8.173 9.117L3.954 7.883a1.152 1.152 0 0 1 .324-2.258h2.59a2.384 2.384 0 0 1 1.336.41.609.609 0 0 0 .762-.078l1.359-1.328a.633.633 0 0 0-.07-.957A5.524 5.524 0 0 0 6.876 2.5V.625A.627.627 0 0 0 6.251 0H5a.627.627 0 0 0-.625.625V2.5h-.1A4.28 4.28 0 0 0 .021 7.172a4.472 4.472 0 0 0 3.273 3.773l4 1.172a1.152 1.152 0 0 1-.324 2.258H4.384a2.384 2.384 0 0 1-1.336-.41.609.609 0 0 0-.762."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.531592Z",
+      "url": "https://kingboost.net/assets/img/product-page/vpn.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"19.493\" height=\"20\" viewbox=\"0 0 19.493 20\">\n    <g id=\"Group_568\" transform=\"translate(-138 -341)\">\n        <path id=\"Rectangle_197\" fill=\"#fff\" d=\"M0 0H15V7H0z\" transform=\"translate(141 346)\"/>\n        <g id=\"vpn\" transform=\"translate(138 341)\">\n            <path id=\"Path_105\" d=\"M18.907 0H.586A.586.586 0 0 0 0 .586V9.56a8.7 8.7 0 0 0 4.479 7.6l4.984 2.763a.586.586 0 0 0 .568 0l4.984-2.763a8.7 8.7 0 0 0 4.479-7.6V.586A.586.586 0 0 0 18.907 0zM15.8"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.532843Z",
+      "url": "https://kingboost.net/image/catalog/new_banner/trustpilot-new.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"101\" height=\"22\" viewBox=\"0 0 101 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M26.1693 5.66406H36.4388V7.55955H32.3953V18.2447H30.179V7.55955H26.1523L26.1693 5.66406ZM35.9989 9.13633H37.8938V10.8976H37.9276C37.9953 10.646 38.1137 10.4112 38.2829 10.1763C38.4521 9.94149 38.6551 9.72342 38.9089 9.53891C39.1458 9.33762 39.4165 9.18665 39.721 9.06923C40.0086 8.95181 40.3131 8.88471 40.6177 8.88471C40.8545 8.88471 41.0237 8.90149 41.1083 8.90149C41.1929 8.91826 41.2944 8."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.534479Z",
+      "url": "https://kingboost.net/assets/img/product-page/ssl.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.667\" height=\"20\" viewbox=\"0 0 16.667 20\">\n    <g id=\"ssl\" transform=\"translate(-42.656)\">\n        <path id=\"Path_12\" fill=\"#333345\" d=\"M59.323 3.325v10.3a3.563 3.563 0 0 1-1.95 3.188l-4.749 2.791-.017.009a3.607 3.607 0 0 1-3.238 0l-.033-.018-4.732-2.782a3.562 3.562 0 0 1-1.95-3.188v-10.3a1.228 1.228 0 0 1 .905-1.184L50.8.026h.007a.729.729 0 0 1 .373 0h.015l7.227 2.112a1.228 1.228 0 0 1 .901 1.187z\"/>\n        <g id=\"Group_70\" transform=\"translate("
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.535499Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/cashback.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"13\" height=\"14\" viewBox=\"0 0 13 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0.5 7C0.5 10.3138 3.1862 13 6.5 13C9.8138 13 12.5 10.3138 12.5 7C12.5 3.6862 9.8138 1 6.5 1C4.04 1 1.925 2.4808 0.9992 4.6M0.5 2.5L0.8 4.9L3.2 4.3\" stroke=\"#2AABEE\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M8.13933 5.83595C8.07933 5.37875 7.55553 4.63895 6.61233 4.63895C5.51673 4.63895 5.05593 5.24735 4.96233 5.55095C4.81653 5.95775 4.84533 6.79355 6.12993 6.88475C7.73493 6."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.536240Z",
+      "url": "https://kingboost.net/assets/img/product-page/chevron-green.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"33\" height=\"32\" viewBox=\"0 0 33 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M7.55218 11.074C7.29114 11.3355 7.14453 11.6898 7.14453 12.0593C7.14453 12.4288 7.29114 12.7832 7.55218 13.0446L15.4242 20.9247C15.7282 21.2287 16.1388 21.3646 16.5362 21.3273C16.8962 21.3273 17.2548 21.1926 17.5282 20.9193L25.4042 13.0433C25.5335 12.914 25.6361 12.7605 25.706 12.5915C25.776 12.4226 25.812 12.2415 25.812 12.0586C25.812 11.8758 25.776 11.6947 25.706 11.5258C25.6361 11.3568"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.536877Z",
+      "url": "https://kingboost.net/catalog/view/theme/default/image/basket.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"15\" height=\"14\" viewBox=\"0 0 15 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13.6383 7.78175L14.8591 2.41C14.8803 2.31917 14.8806 2.22472 14.8601 2.13375C14.8395 2.04278 14.7986 1.95766 14.7404 1.88478C14.6822 1.8119 14.6082 1.75317 14.524 1.71299C14.4399 1.67281 14.3477 1.65223 14.2544 1.65281H4.11123L3.87852 0.495421C3.85022 0.35468 3.77374 0.228209 3.66224 0.137787C3.55074 0.0473637 3.4112 -0.00135188 3.26765 2.85511e-05H0.617037C0.453389 2.85511e-05 0.296443 0.06"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.537593Z",
+      "url": "https://kingboost.net/assets/img/product-page/left-arrow.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"7\" height=\"12\" viewbox=\"0 0 7 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M-4.70581e-07 1.23436L-2.43646e-07 6.42602L-3.92955e-08 11.101C-4.3264e-09 11.901 0.966667 12.301 1.53333 11.7344L5.85 7.41769C6.54167 6.72602 6.54167 5.60102 5.85 4.90936L4.20833 3.26769L1.53333 0.592689C0.966666 0.0343561 -5.0555e-07 0.434357 -4.70581e-07 1.23436Z\" fill=\"#00b67a\"/>\n</svg>"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.538198Z",
+      "url": "https://kingboost.net/image/catalog/new_banner/Star.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.51897 14.224L13.6314 13.1818L15.3497 18.4773L9.51897 14.224ZM18.9832 7.37927H11.7442L9.51897 0.562744L7.29372 7.37927H0.0546875L5.91353 11.6044L3.68829 18.421L9.54708 14.1958L13.1525 11.6044L18.9832 7.37927Z\" fill=\"white\"/>\n</svg>\n"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:51.538803Z",
+      "url": "https://kingboost.net/assets/img/product-page/right-arrow.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"7\" height=\"12\" viewbox=\"0 0 7 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M-4.70581e-07 1.23436L-2.43646e-07 6.42602L-3.92955e-08 11.101C-4.3264e-09 11.901 0.966667 12.301 1.53333 11.7344L5.85 7.41769C6.54167 6.72602 6.54167 5.60102 5.85 4.90936L4.20833 3.26769L1.53333 0.592689C0.966666 0.0343561 -5.0555e-07 0.434357 -4.70581e-07 1.23436Z\" fill=\"#00b67a\"/>\n</svg>"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.564257Z",
+      "url": "https://kingboost.net/assets/img/logo-white-2.svg",
+      "status": 200,
+      "request_method": "GET",
+      "body_text": "<svg width=\"187\" height=\"36\" viewBox=\"0 0 187 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6983_21235)\">\n<g clip-path=\"url(#clip1_6983_21235)\">\n<g clip-path=\"url(#clip2_6983_21235)\">\n<path d=\"M43.0039 23.9229L41.892 25.0207C41.805 25.1064 41.736 25.2086 41.6888 25.3213C41.6417 25.434 41.6175 25.5549 41.6176 25.677V28.2234C41.6176 28.3445 41.5937 28.4643 41.5473 28.5762C41.501 28.688 41.433 28.7895 41.3473 28.8751C41.2617 28.9606 41.16 29.0284 41.0481 29.0746C40.93"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.564847Z",
+      "url": "https://kingboost.net/index.php?route=api/product/getPopularProductsByCategoryId&category_id=67&api_token=",
+      "status": 200,
+      "request_method": "GET",
+      "body_json": [
+        {
+          "product_id": "94061",
+          "image": "catalog/5_wow_midnight/pvp/arena_solo_shuffle_rating_midnight.jpg",
+          "name": "Arena Solo Shuffle Rating S1",
+          "price": "€3.99",
+          "price2": "3.6900",
+          "thumb": "https://kingboost.net/image/cache/catalog/5_wow_midnight/pvp/arena_solo_shuffle_rating_midnight-220x185.jpg",
+          "href": "https://kingboost.net/arena-solo-shuffle-rating-s1/"
+        },
+        {
+          "product_id": "83625",
+          "image": "catalog/5_wow_midnight/part_6/all_season_1_raids_bundle.jpg",
+          "name": "[10/10] Season 1 Raids Bundle",
+          "price": "€11.99",
+          "price2": "19.9900",
+          "thumb": "https://kingboost.net/image/cache/catalog/5_wow_midnight/part_6/all_season_1_raids_bundle-220x185.jpg",
+          "href": "https://kingboost.net/all-season-1-raids-bundle/"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.566848Z",
+      "url": "https://kingboost.net/index.php?route=api/product/getPopularProductsByCategoryId&category_id=67&api_token=",
+      "status": 200,
+      "request_method": "GET",
+      "body_json": [
+        {
+          "product_id": "94061",
+          "image": "catalog/5_wow_midnight/pvp/arena_solo_shuffle_rating_midnight.jpg",
+          "name": "Arena Solo Shuffle Rating S1",
+          "price": "€3.99",
+          "price2": "3.6900",
+          "thumb": "https://kingboost.net/image/cache/catalog/5_wow_midnight/pvp/arena_solo_shuffle_rating_midnight-220x185.jpg",
+          "href": "https://kingboost.net/arena-solo-shuffle-rating-s1/"
+        },
+        {
+          "product_id": "83625",
+          "image": "catalog/5_wow_midnight/part_6/all_season_1_raids_bundle.jpg",
+          "name": "[10/10] Season 1 Raids Bundle",
+          "price": "€11.99",
+          "price2": "19.9900",
+          "thumb": "https://kingboost.net/image/cache/catalog/5_wow_midnight/part_6/all_season_1_raids_bundle-220x185.jpg",
+          "href": "https://kingboost.net/all-season-1-raids-bundle/"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.568039Z",
+      "url": "https://kingboost.net/cdn-cgi/challenge-platform/h/g/jsd/oneshot/aae2b9a1c261/0.2882044519163576:1786446032:hSSJLBpf9Kvxa-qFzKRkwErDz40HH_9hwfEHlym3OBU/a296d8feaac1bbdc",
+      "status": 200,
+      "request_method": "POST",
+      "body_text": ""
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.568614Z",
+      "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=560758113.1786447192&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&tid=AW-363606320&en=page_view&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&scrsrc=www.googletagmanager.com&rnd=1897122353.1786447192&navt=n&npa=0&gtm=45be6871v9215914591za200zd9215914591xec&gcs=G111&gcd=13t3t3t2t5l1&dma_cps=a&dma=1&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~119527020~119896802~120125304~120315583&tft=1786447191684&tfd=1528&tids=AW-363606320&fmt=8",
+      "status": 200,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.569504Z",
+      "url": "https://www.google.com/rmkt/collect/363606320/?random=1786447191652&cv=11&fst=1786447191652&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6871v9215914591za200zd9215914591xec&gcd=13t3t3t2t5l1&dma_cps=a&dma=1&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~119527020~119896802~120125304~120315583&u_w=1280&u_h=720&url=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&rcb=7&frm=0&tiba=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=560758113.1786447192&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "status": 200,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.570497Z",
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=560758113.1786447192&gtm=45be6871v9215914591za200zd9215914591xec&fmt=8",
+      "status": 204,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.571301Z",
+      "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&ae=g&auid=560758113.1786447192&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&en=page_view&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&scrsrc=www.googletagmanager.com&rnd=1897122353.1786447192&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6871v848658952za200zd848658952xea&gcs=G111&gcd=13t3t3t2t5l1&dma_cps=a&dma=1&tag_exp=115616985~115938465~115938468~118897920~118897930~119404701~119527020~119896802&tft=1786447191842&tfd=1686&fmt=8",
+      "status": 200,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.572851Z",
+      "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-CTZWD5FLM6&gtm=45je6871v871549625z8848658952za200zb9215914591zd9215914591&_p=1786447191140&_gaz=1&gcs=G111&gcd=13t3t3t2t5l1&npa=0&dma_cps=a&dma=1&_eu=AAAAAGAC&are=1&cid=1940615694.1786447192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=ru&gaf=2&_s=1&tag_exp=115616985~115938465~115938469~118897920~118897930~119367802~119367810~119527020~119896802~120385422&sid=1786447191&sct=1&seg=0&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=1760",
+      "status": 204,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.574266Z",
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1192191102&t=pageview&_s=1&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&ul=ru&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&sr=1280x720&vp=1280x720&_u=YADAAEABAAAAACAAI~&jid=1840030351&gjid=1731998117&cid=1940615694.1786447192&tid=UA-197949414-1&_gid=475658049.1786447192&_r=1&_slc=1&gtm=45He6871n81WP8MPC9v848658952za200zd848658952&gcs=G111&gcd=13t3t3t2t5l1&dma_cps=a&dma=1&tag_exp=115616985~115938465~115938468~118897920~118897930~119404701~119527020~119896802&z=1383378947",
+      "status": 200,
+      "request_method": "POST",
+      "body_text": "2,x"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.574946Z",
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-279642216&gtm=45je6871za200zb9215914591zd9215914591&_p=1786447191140&gcs=G111&gcd=13t3t3t2t5l1&npa=0&dma_cps=a&dma=1&are=1&cid=1940615694.1786447192&frm=0&pscdl=noapi&rcb=15&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=ru&_s=1&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~119404701~119527019~119793973~119896802&cu=EUR&sid=1786447191&sct=1&seg=0&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&en=view_item&_fv=1&_ss=1&_ee=1&pr1=nmPantheon%20Carry~id22696~pr0.09~lp1~qt1~lnDestiny%202%20Boost~caDestiny%202%20Boost&tfd=1839",
+      "status": 204,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.580103Z",
+      "url": "https://embed.tawk.to/_s/v4/app/6a79567aaa5/languages/en.json",
+      "status": 200,
+      "request_method": "GET",
+      "body_json": {
+        "bubble": {
+          "attention_grabber": "Chat attention grabber"
+        },
+        "chat": {
+          "accept_call": "Accept",
+          "active": "Active",
+          "agent_profile_image": "Agent profile image",
+          "agent_ringing": "Incoming Call",
+          "all_conversations": "See all conversations",
+          "call_end_details": "Started at {{ startedOn }} and lasted {{ duration }}",
+          "call_error_load": "Unable to load call details.",
+          "call_started_on": "Started at {{ startedOn }}",
+          "chat_ended": "Your chat has ended",
+          "chat_icon": "Chat icon",
+          "chat_qm": "Chat?",
+          "chat_text": "Chat",
+          "close_icon": "Close icon",
+          "completed_call": "Call ended",
+          "conversation_ended_on": "Conversation ended on",
+          "decline_call": "Decline",
+          "default_name": "You (change name)",
+          "department_is_away": "Department {{ strongStart }} {{ departmentName }} {{ strongEnd }} is currently away.",
+          "department_is_offline": "Department {{ strongStart }} {{ departmentName }} {{ strongEnd }} is currently offline. You might be served by another department.",
+          "download": "Download",
+          "download_file": "Download File",
+          "drag_drop_text": "Drop files here to upload",
+          "emoji_error_load": "Unable to load emojis",
+          "error_title": "Error",
+          "failed": "Failed",
+          "general_upload_error": "\"{{ fileName }}\", please try again.",
+          "general_upload_error_label": "Unable to upload file",
+          "go_to_latest": "Go to latest",
+          "hide_button": "Hide Chat",
+          "hours_one": "{{ count }} hour",
+          "hours_other": "{{ count }} hours",
+          "incoming_call_message": "Incoming call from {{ name }}",
+          "insert_emoji": "Insert emoji",
+          "just_now": "just now",
+          "limit_2": "The maximum file size is 2MB for mobile browsers, please upload a smaller file.",
+          "limit_50": "The maximum file size is 50MB, please upload a smaller file.",
+          "message_not_delivered": "Message not delivered, click here to resend.",
+          "message_queued_text_one": "Estimated wait time is {{ strongStart }} {{ count }} minute {{ strongEnd }}",
+          "message_queued_text_other": "Estimated wait time is {{ strongStart }} {{ count }} minutes {{ strongEnd }}",
+          "message_too_long": "Message cannot exceed 5000 characters",
+          "minutes_one": "{{ count }} minute",
+          "minutes_other": "{{ count }} minutes",
+          "missed_agent": "Your call was missed",
+          "missed_visitor": "You missed a call",
+          "missed_visitor_message_preview": "You missed a call from",
+          "mobile_name": "You",
+          "new_chat": "Start New Chat",
+          "new_conversation": "New Conversation",
+          "new_message_one": "{{ count }} new message",
+          "new_message_other": "{{ count }} new messages",
+          "new_messages": "New messages",
+          "notification_title": "notification",
+          "ongoing_call": "Ongoing Call",
+          "past": "{{ time }} ago",
+          "pasted_image_title": "Pasted image at {{ dateTime }}",
+          "profile_prechat_text": "Please fill out the form below to start chatting with me.",
+          "rejected_call": "You rejected this call",
+          "remove_rate": "You removed your rating for this conversation",
+          "resend": "Resend",
+          "retry": "Retry.",
+          "return_to_live_chat": "Return to live chat",
+          "say_something": "Write a reply..",
+          "screen_share_error": "Screen share is not available.",
+          "seconds_one": "{{ count }} second",
+          "seconds_other": "{{ count }} seconds",
+          "send_mail": "Send Mail",
+          "sent_file": "Sent a file",
+          "sent_form": "Sent a form",
+          "sent_suggested_message": "Sent a suggested message",
+          "today_time": "Today, {{ time }}",
+          "try_again": "Try again.",
+          "unanswered": "Unanswered",
+          "uploading": "Uploading…",
+          "video_call_error": "Video call is not available.",
+          "visitor_ringing": "Calling…",
+          "voice_call_error": "Voice call is not available.",
+          "warning": "Warning",
+          "we_are_live": "We are live and ready to chat with you now. Say something to start a live chat.",
+          "chat_widget": "Chat widget",
+          "end_call": "End call",
+          "recent": "Recent",
+          "start_new_chat": "Start a new chat",
+          "now": "now"
+        },
+        "days": {
+          "0": "Sunday",
+          "1": "Monday",
+          "2": "Tuesday",
+          "3": "Wednesday",
+          "4": "Thursday",
+          "5": "Friday",
+          "6": "Saturday"
+        },
+        "form": {
+          "any": "Any",
+          "cancel_button": "Cancel",
+          "chat_ended": "Your chat has ended",
+          "close_button": "Close",
+          "department": "Department",
+          "departments_error_message": "Department is required.",
+          "departments_placeholder": "select department..",
+          "email": "Email",
+          "email_error_message": "Invalid email address.",
+          "email_placeholder": "Email Address",
+          "email_transcript_form_message": "Please fill out the form below to have this conversation sent to your email address.",
+          "email_transcript_success": "Sent email transcript request.",
+          "email_transcript_to": "Email transcript to",
+          "end_chat_message": "Thank you for chatting with us. Feel free to start a new chat session or enter your email and send a transcript of this conversation to your inbox.",
+          "end_chat_message_2": "Thank you for chatting with us. Feel free to start a new chat session.",
+          "end_chat_title": "Are you sure you want to end this chat?",
+          "error_saving": "Unable to save. Please try again",
+          "message": "Message",
+          "message_placeholder": "your message..",
+          "name": "Name",
+          "name_error_message": "Name must be provided.",
+          "name_form_message": "Please change your name so we can recognize you the next time.",
+          "offline_form_message": "Please fill out the form below and we will get back to you as soon as possible.",
+          "offline_message_not_sent": "Your message was not delivered, please retry",
+          "offline_message_sent": "Your message was sent successfully!",
+          "phone_error_message": "Country code is required (e.g. +123456789)",
+          "pre_chat_form_message": "Please fill out the form below to start chatting with the next available agent.",
+          "pre_chat_form_message_profile": "Please fill out the form below to start chatting with me.",
+          "question_placeholder": "your query..",
+          "required_error_message": "This field is required",
+          "save_button": "Save",
+          "send_again": "Send Again",
+          "send_button": "Send",
+          "send_message": "Send message",
+          "start_chat_button": "Start Chat",
+          "submit_button": "Submit",
+          "submitted_from": "Submitted From",
+          "submitting_process": "Submitting",
+          "transcript_message": "Feel free to enter your email and send a transcript of this conversation to your inbox.",
+          "visit_button": "Visit tawk.to",
+          "ticket_form_success_message": "Your ticket has been submitted. Thank you!",
+          "request_sent": "Your request has been sent",
+          "phone": "Phone",
+          "subject": "Subject",
+          "lead_form_success_message": "Thank you for your details! We'll get back to you as soon as possible.",
+          "incomplete_number": "Incomplete number",
+          "all_required_error_message": "Fill in all required fields to submit.",
+          "phone_invalid_country_code": "Invalid country code"
+        },
+        "home": {
+          "banner_image": "Banner image",
+          "chat_button": "New Conversation",
+          "chat_input": "Type here and press enter...",
+          "heading_main": "Hi there 👋",
+          "heading_sub": "Need help? Search our help center for answers or start a conversation:",
+          "kb_search": "Search for answers",
+          "logo_image": "Logo image",
+          "chat_button_subtitle": "We typically reply in a few minutes",
+          "recent_conversations": "Recent Conversation",
+          "kb_featured_articles": "Knowledge Base",
+          "home": "Home",
+          "messages": "Messages",
+          "no_recent_conversations": "No recent conversations"
+        },
+        "kb": {
+          "article_image": "Article image",
+          "article_rating": "Was this article helpful?",
+          "article_rating_count": "{{ totalLikes }} out of {{ totalVotes }} liked this article",
+          "author_profile_image": "Author profile image",
+          "clear_search": "Clear Search",
+          "downvote_rating_button": "No",
+          "help_center": "Help Center",
+          "negative_rating": "Negative",
+          "positive_rating": "Positive",
+          "recent_searches": "Recent Searches",
+          "search_fail_description": "Please, try again",
+          "search_fail_title": "No search results",
+          "search_placeholder": "Search for answers",
+          "search_results": "Search Results",
+          "show_all_results": "Show all results ({{ num }})",
+          "submit_search": "Submit Search",
+          "upvote_rating_button": "Yes",
+          "view_full": "View in full"
+        },
+        "menu": {
+          "add_chat_to_your_website": "Add Chat to your website",
+          "change_name": "Change Name",
+          "email_transcript": "Email transcript",
+          "end_chat_session": "End this chat session",
+          "popout_widget": "Pop out widget",
+          "sound_off": "Sound Off",
+          "sound_on": "Sound On"
+        },
+        "months": {
+          "0": "January",
+          "1": "February",
+          "10": "November",
+          "11": "December",
+          "2": "March",
+          "3": "April",
+          "4": "May",
+          "5": "June",
+          "6": "July",
+          "7": "August",
+          "8": "September",
+          "9": "October"
+        },
+        "notifications": {
+          "dismiss_alert": "Dismiss Alert",
+          "maximum_file_upload_warning": "Sorry, file transfer is limited to {{ limitFileNumber }} files at a time. Please try the following file(s) again :",
+          "maximum_size_upload_warning": "Sorry, file transfer is limited to {{ limitFileSize }} per file. Please compress the following file(s) and try again.",
+          "reconnecting": "Reconnecting",
+          "retry": "Retry"
+        },
+        "overlay": {
+          "cookies_off": "You can't use this chat because your browser's cookie functionality is turned off. Please turn it on and refresh your browser.",
+          "inactive": "Click here to reinitiate the chat",
+          "maintenance": "Chat is in maintenance",
+          "tawk_content": "This widget is powered by tawk.to - a free messaging application that lets you monitor and engage with the visitors on your website."
+        },
+        "rollover": {
+          "back": "Back",
+          "chat_menu": "Menu",
+          "email_transcript_option": "Email Transcript",
+          "end": "End Chat",
+          "knowledge_base": "knowledge Base",
+          "maximize": "Maximize",
+          "minimize": "Minimize",
+          "negative_rating": "Rate this conversation with -1",
+          "pop_out": "Pop out",
+          "positive_rating": "Rate this conversation with +1",
+          "rate_chat": "Rate this chat",
+          "resend_message": "Resend message",
+          "resize": "Resize",
+          "screen_share": "Screen Share",
+          "upload_file": "Upload File",
+          "video_call": "Video Call",
+          "voice_call": "Voice Call"
+        },
+        "routes": {
+          "all_agents": "All Agents",
+          "conversations": "Conversations",
+          "load_more": "Load More"
+        },
+        "status": {
+          "away": "Away",
+          "offline": "Offline",
+          "online": "Online"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.580900Z",
+      "url": "https://embed.tawk.to/_s/v4/app/6a79567aaa5/languages/en_dev.json",
+      "status": 200,
+      "request_method": "GET",
+      "body_json": {
+        "bubble": {
+          "attention_grabber": "Chat attention grabber"
+        },
+        "chat": {
+          "accept_call": "Accept",
+          "active": "Active",
+          "agent_profile_image": "Agent profile image",
+          "agent_ringing": "Incoming Call",
+          "all_conversations": "See all conversations",
+          "call_end_details": "Started at {{ startedOn }} and lasted {{ duration }}",
+          "call_error_load": "Unable to load call details.",
+          "call_started_on": "Started at {{ startedOn }}",
+          "chat_ended": "Your chat has ended",
+          "chat_icon": "Chat icon",
+          "chat_qm": "Chat?",
+          "chat_text": "Chat",
+          "chat_widget": "Chat widget",
+          "close_icon": "Close icon",
+          "completed_call": "Call ended",
+          "conversation_ended_on": "Conversation ended on",
+          "decline_call": "Decline",
+          "default_name": "You (change name)",
+          "department_is_away": "Department {{ strongStart }} {{ departmentName }} {{ strongEnd }} is currently away.",
+          "department_is_offline": "Department {{ strongStart }} {{ departmentName }} {{ strongEnd }} is currently offline. You might be served by another department.",
+          "download": "Download",
+          "download_file": "Download File",
+          "drag_drop_text": "Drop files here to upload",
+          "emoji_error_load": "Unable to load emojis",
+          "end_call": "End call",
+          "error_title": "Error",
+          "failed": "Failed",
+          "general_upload_error": "\"{{ fileName }}\", please try again.",
+          "general_upload_error_label": "Unable to upload file",
+          "go_to_latest": "Go to latest",
+          "hide_button": "Hide Chat",
+          "hours_one": "{{ count }} hour",
+          "hours_other": "{{ count }} hours",
+          "incoming_call_message": "Incoming call from {{ name }}",
+          "insert_emoji": "Insert emoji",
+          "voice_message": "Voice Message",
+          "just_now": "just now",
+          "limit_2": "The maximum file size is 2MB for mobile browsers, please upload a smaller file.",
+          "limit_50": "The maximum file size is 50MB, please upload a smaller file.",
+          "message_not_delivered": "Message not delivered, click here to resend.",
+          "message_queued_text_one": "Estimated wait time is {{ strongStart }} {{ count }} minute {{ strongEnd }}",
+          "message_queued_text_other": "Estimated wait time is {{ strongStart }} {{ count }} minutes {{ strongEnd }}",
+          "message_too_long": "Message cannot exceed 5000 characters",
+          "minutes_one": "{{ count }} minute",
+          "minutes_other": "{{ count }} minutes",
+          "missed_agent": "Your call was missed",
+          "missed_visitor": "You missed a call",
+          "missed_visitor_message_preview": "You missed a call from",
+          "mobile_name": "You",
+          "new_chat": "Start New Chat",
+          "new_conversation": "New Conversation",
+          "new_message_one": "{{ count }} new message",
+          "new_message_other": "{{ count }} new messages",
+          "new_messages": "New messages",
+          "notification_title": "notification",
+          "ongoing_call": "Ongoing Call",
+          "past": "{{ time }} ago",
+          "pasted_image_title": "Pasted image at {{ dateTime }}",
+          "profile_prechat_text": "Please fill out the form below to start chatting with me.",
+          "rejected_call": "You rejected this call",
+          "remove_rate": "You removed your rating for this conversation",
+          "resend": "Resend",
+          "retry": "Retry.",
+          "return_to_live_chat": "Return to live chat",
+          "say_something": "Write a reply..",
+          "screen_share_error": "Screen share is not available.",
+          "seconds_one": "{{ count }} second",
+          "seconds_other": "{{ count }} seconds",
+          "send_mail": "Send Mail",
+          "sent_file": "Sent a file",
+          "sent_form": "Sent a form",
+          "sent_suggested_message": "Sent a suggested message",
+          "today_time": "Today, {{ time }}",
+          "try_again": "Try again.",
+          "unanswered": "Unanswered",
+          "uploading": "Uploading...",
+          "video_call_error": "Video call is not available.",
+          "visitor_ringing": "Calling...",
+          "voice_call_error": "Voice call is not available.",
+          "warning": "Warning",
+          "we_are_live": "We are live and ready to chat with you now. Say something to start a live chat.",
+          "recent": "Recent",
+          "start_new_chat": "Start a new Chat",
+          "now": "now",
+          "click_to_record": "Click to start recording",
+          "start_recording": "Start Recording",
+          "stop_recording": "Stop Recording",
+          "rerecord": "Re-record"
+        },
+        "days": {
+          "0": "Sunday",
+          "1": "Monday",
+          "2": "Tuesday",
+          "3": "Wednesday",
+          "4": "Thursday",
+          "5": "Friday",
+          "6": "Saturday"
+        },
+        "form": {
+          "any": "Any",
+          "cancel_button": "Cancel",
+          "chat_ended": "Your chat has ended",
+          "close_button": "Close",
+          "department": "Department",
+          "departments_error_message": "Department is required.",
+          "departments_placeholder": "select department..",
+          "email": "Email",
+          "email_error_message": "Invalid email address.",
+          "email_placeholder": "Email Address",
+          "email_transcript_form_message": "Please fill out the form below to have this conversation sent to your email address.",
+          "email_transcript_success": "Sent email transcript request.",
+          "email_transcript_to": "Email transcript to",
+          "end_chat_message": "Thank you for chatting with us. Feel free to start a new chat session or enter your email and send a transcript of this conversation to your inbox.",
+          "end_chat_message_2": "Thank you for chatting with us. Feel free to start a new chat session.",
+          "end_chat_title": "Are you sure you want to end this chat?",
+          "error_saving": "Unable to save. Please try again",
+          "message": "Message",
+          "message_placeholder": "your message..",
+          "name": "Name",
+          "name_error_message": "Name must be provided.",
+          "name_form_message": "Please change your name so we can recognize you the next time.",
+          "offline_form_message": "Please fill out the form below and we will get back to you as soon as possible.",
+          "offline_message_not_sent": "Your message was not delivered, please retry",
+          "offline_message_sent": "Your message was sent successfully!",
+          "phone_error_message": "Invalid phone number",
+          "phone_invalid_country_code": "Invalid country code",
+          "phone": "Phone",
+          "pre_chat_form_message": "Please fill out the form below to start chatting with the next available agent.",
+          "pre_chat_form_message_profile": "Please fill out the form below to start chatting with me.",
+          "question_placeholder": "your query..",
+          "request_sent": "Your request has been sent",
+          "required_error_message": "This field is required",
+          "all_required_error_message": "Fill in all required fields to submit.",
+          "save_button": "Save",
+          "send_again": "Send Again",
+          "send_button": "Send",
+          "send_message": "Send message",
+          "subject": "Subject",
+          "start_chat_button": "Start Chat",
+          "submit_button": "Submit",
+          "submitted_from": "Submitted From",
+          "submitting_process": "Submitting",
+          "transcript_message": "Feel free to enter your email and send a transcript of this conversation to your inbox.",
+          "visit_button": "Visit tawk.to",
+          "lead_form_success_message": "Thank you for your details! We'll get back to you as soon as possible.",
+          "ticket_form_success_message": "Your ticket has been submitted. Thank you!",
+          "incomplete_number": "Incomplete number"
+        },
+        "home": {
+          "banner_image": "Banner image",
+          "chat_button": "New Conversation",
+          "chat_button_subtitle": "We typically reply in a few minutes",
+          "chat_input": "Type here and press enter..",
+          "heading_main": "Hi there 👋",
+          "heading_sub": "Need help? Search our help center for answers or start a conversation:",
+          "kb_search": "Search for answers",
+          "logo_image": "Logo image",
+          "recent_conversations": "Recent Conversation",
+          "kb_featured_articles": "Knowledge Base",
+          "home": "Home",
+          "messages": "Messages",
+          "no_recent_conversations": "No recent conversations"
+        },
+        "kb": {
+          "article_image": "Article image",
+          "article_rating": "Was this article helpful?",
+          "article_rating_count": "{{ totalLikes }} out of {{ totalVotes }} liked this article",
+          "author_profile_image": "Author profile image",
+          "clear_search": "Clear Search",
+          "downvote_rating_button": "No",
+          "help_center": "Help Center",
+          "negative_rating": "Negative",
+          "positive_rating": "Positive",
+          "recent_searches": "Recent Searches",
+          "search_fail_description": "Please, try again",
+          "search_fail_title": "No search results",
+          "search_placeholder": "Search for answers",
+          "search_results": "Search Results",
+          "show_all_results": "Show all results ({{ num }})",
+          "submit_search": "Submit Search",
+          "upvote_rating_button": "Yes",
+          "view_full": "View in full"
+        },
+        "menu": {
+          "add_chat_to_your_website": "Add Chat to your website",
+          "change_name": "Change Name",
+          "email_transcript": "Email transcript",
+          "end_chat_session": "End this chat session",
+          "popout_widget": "Pop out widget",
+          "sound_off": "Sound Off",
+          "sound_on": "Sound On"
+        },
+        "months": {
+          "0": "January",
+          "1": "February",
+          "10": "November",
+          "11": "December",
+          "2": "March",
+          "3": "April",
+          "4": "May",
+          "5": "June",
+          "6": "July",
+          "7": "August",
+          "8": "September",
+          "9": "October"
+        },
+        "notifications": {
+          "dismiss_alert": "Dismiss Alert",
+          "maximum_file_upload_warning": "Sorry, file transfer is limited to {{ limitFileNumber }} files at a time. Please try the following file(s) again :",
+          "maximum_size_upload_warning": "Sorry, file transfer is limited to {{ limitFileSize }} per file. Please compress the following file(s) and try again.",
+          "reconnecting": "Reconnecting",
+          "retry": "Retry"
+        },
+        "overlay": {
+          "cookies_off": "You can't use this chat because your browser's cookie functionality is turned off. Please turn it on and refresh your browser.",
+          "inactive": "Click here to reinitiate the chat",
+          "maintenance": "Chat is in maintenance",
+          "tawk_content": "This widget is powered by tawk.to - a free messaging application that lets you monitor and engage with the visitors on your website."
+        },
+        "rollover": {
+          "back": "Back",
+          "chat_menu": "Menu",
+          "email_transcript_option": "Email Transcript",
+          "end": "End Chat",
+          "knowledge_base": "knowledge Base",
+          "maximize": "Maximize",
+          "minimize": "Minimize",
+          "negative_rating": "Rate this conversation with -1",
+          "pop_out": "Pop out",
+          "positive_rating": "Rate this conversation with +1",
+          "rate_chat": "Rate this chat",
+          "resend_message": "Resend message",
+          "resize": "Resize",
+          "screen_share": "Screen Share",
+          "upload_file": "Upload File",
+          "video_call": "Video Call",
+          "voice_call": "Voice Call"
+        },
+        "routes": {
+          "all_agents": "All Agents",
+          "conversations": "Conversations",
+          "load_more": "Load More"
+        },
+        "status": {
+          "away": "Away",
+          "offline": "Offline",
+          "online": "Online"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.581851Z",
+      "url": "https://va.tawk.to/v1/widget-settings?propertyId=58cad3706b2ec15bd9001d66&widgetId=default&sv=null",
+      "status": 200,
+      "request_method": "GET",
+      "body_json": {
+        "ok": true,
+        "data": {
+          "settingsVersion": "2-229-1",
+          "propertyName": "kingboost.net",
+          "branding": {
+            "whitelabeled": true,
+            "text": "",
+            "url": "",
+            "textColor": "#000000"
+          },
+          "widget": {
+            "type": "inline",
+            "version": 220,
+            "agentDrivenStatus": false,
+            "language": "en",
+            "minimized": {
+              "desktop": {
+                "type": "rectangle",
+                "height": 40,
+                "width": 250,
+                "borderRadiusTop": 15,
+                "borderRadiusBottom": 0
+              },
+              "mobile": {
+                "type": "rectangle"
+              }
+            },
+            "maximized": {
+              "desktop": {
+                "height": 520,
+                "width": 350
+              }
+            },
+            "theme": {
+              "header": {
+                "background": "#38da3c",
+                "text": "#ffffff"
+              },
+              "agent": {
+                "messageBackground": "#0093e0",
+                "messageText": "#ffffff"
+              },
+              "visitor": {
+                "messageBackground": "#e8f8ed",
+                "messageText": "#050806"
+              }
+            },
+            "notification": {
+              "all": {
+                "estimatedWaitTime": false,
+                "sound": true,
+                "agentTyping": true,
+                "visitorTyping": true,
+                "tab": false
+              },
+              "desktop": {
+                "preview": true
+              },
+              "mobile": {
+                "preview": false
+              }
+            },
+            "behavior": {
+              "click": "max",
+              "defaultView": "home"
+            },
+            "visibility": {
+              "all": {
+                "showWhenOffline": true
+              },
+              "desktop": {
+                "position": "br",
+                "show": true
+              },
+              "mobile": {
+                "position": "br",
+                "show": true
+              }
+            },
+            "features": {
+              "emoji": true,
+              "uploads": true,
+              "rating": false,
+              "transcript": false
+            },
+            "components": {
+              "liveChat": true,
+              "kb": true,
+              "webrtc": true
+            },
+            "scheduler": {
+              "enabled": false
+            },
+            "states": {
+              "online": {
+                "header": [
+                  {
+                    "id": "heading:SCnMDenMrH",
+                    "type": "heading",
+                    "content": {
+                      "value": "24/7 Support",
+                      "alignment": "left"
+                    }
+                  },
+                  {
+                    "id": "text:bxfrc75GOE",
+                    "type": "text",
+                    "content": {
+                      "value": "Have questions? 🙂 Just message - we reply within 5-10 seconds!",
+                      "alignment": "left"
+                    }
+                  }
+                ],
+                "body": [
+                  {
+                    "id": "chat:tifCTBWshX",
+                    "type": "chat",
+                    "content": {
+                      "buttonText": "New Conversation",
+                      "inputPlaceholder": "Type here and press enter..",
+                      "recentConvCardTitleText": "Recent Conversations",
+                      "buttonSubtitle": "We typically reply in a few minutes"
+                    }
+                  }
+                ],
+                "minimizedText": "Online"
+              },
+              "away": {
+                "header": [],
+                "body": [
+                  {
+                    "id": "chat:e5hlzYfaf4",
+                    "type": "chat",
+                    "content": {
+                      "buttonText": "New Conversation",
+                      "inputPlaceholder": "Type here and press enter..",
+                      "recentConvCardTitleText": "Recent Conversations",
+                      "buttonSubtitle": "We typically reply in a few minutes"
+                    }
+                  }
+                ],
+                "minimizedText": "Away"
+              },
+              "offline": {
+                "header": [
+                  {
+                    "id": "text:NtIcg_D_SO",
+                    "type": "text",
+                    "content": {
+                      "value": "Please fill out the form below and we will get back to you as soon as possible.",
+                      "alignment": "center"
+                    }
+                  }
+                ],
+                "body": [],
+                "minimizedText": "Send message"
+              }
+            },
+            "usPrivacyShield": {
+              "default": {
+                "enabled": false,
+                "form": {
+                  "aiLabeling": false,
+                  "policy": {
+                    "text": "",
+                    "url": ""
+                  },
+                  "actions": {
+                    "accept": "Accept & Start Chat",
+                    "reject": "No thanks"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-08-11T11:19:53.583263Z",
+      "url": "https://kingboost.net/index.php?route=extension/total/cashback/calcCashback",
+      "status": 403,
+      "request_method": "POST",
+      "body_text": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-0KsuJvPwHVgQQUOo0YJiYJ&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-s"
+    },
+    {
+      "timestamp": "2026-08-11T11:19:54.214671Z",
+      "url": "https://va.tawk.to/v1/session/start",
+      "status": 200,
+      "request_method": "POST",
+      "body_json": {
+        "ok": true,
+        "data": {
+          "uid": {
+            "domain": "kingboost.net",
+            "u": "1.1vXnyLYpaobKXplKTyGBBQGjlWwGAvwZgPjMhi770cO9WrKuLFp9fboxv00uHlgViveqxm8Zgg8gQBrH1cyC5zaGYedhkNU5dkyUKOrOgqzmRxKq9wjtC0I",
+            "uv": 3
+          },
+          "vid": "58cad3706b2ec15bd9001d66-mjCw2_nHyyeKRToiE54nM",
+          "tkn": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InZpc2l0b3ItYXBwbGljYXRpb24tc2VydmVyLTIwMjEwMjIifQ.eyJwaWQiOiI1OGNhZDM3MDZiMmVjMTViZDkwMDFkNjYiLCJ2aWQiOiI1OGNhZDM3MDZiMmVjMTViZDkwMDFkNjYtbWpDdzJfbkh5eWVLUlRvaUU1NG5NIiwic2lkIjoiNmE3YjA1NWExNjhiMjM2NTdlMWVkZTc2IiwiaWF0IjoxNzg2NDQ3MTk0LCJleHAiOjE3ODY0NDg5OTQsImp0aSI6IjV2bG5lcXRGM2pJbGxWN1lMMGJhYyJ9.PVbwagoQlueGc-3UR2HC6jlqYdsAIjAPS2jKrksrZHdg1wBX5gWhTkKx2htzqk20Pbzy-e9nOr2bKpaRwGf9OA",
+          "tknExp": 1800,
+          "sk": "6a7b055a168b23657e1ede76",
+          "n": "V1786447193583560",
+          "e": "",
+          "te": "",
+          "chid": "9406f700-9576-11f1-972e-01228ddc425e",
+          "c": [],
+          "cver": 0,
+          "cw": "min",
+          "sdo": true,
+          "dpt": "",
+          "vss": "vsb50.tawk.to",
+          "pcfs": false,
+          "bblc": false,
+          "lmst": 0,
+          "transfer": null,
+          "transferVer": 1,
+          "cc": "PL",
+          "rc": "12",
+          "ast": "online",
+          "dptst": [],
+          "asver": 55372,
+          "ewt": 0,
+          "settingsVersion": "2-229-1"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-08-11T11:19:56.965785Z",
+      "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-CTZWD5FLM6&gtm=45je6871v871549625za200zb9215914591zd9215914591&_p=1786447191140&gcs=G111&gcd=13t3t3t2t5l1&npa=0&dma_cps=a&dma=1&_eu=AAAAAGQC&are=1&cid=1940615694.1786447192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=ru&gaf=2&_s=2&tag_exp=115616985~115938465~115938469~118897920~118897930~119367802~119367810~119527020~119896802~120385422&cu=EUR&sid=1786447191&sct=1&seg=0&dl=https%3A%2F%2Fkingboost.net%2Fdestiny-boost%2Fraids%2Fpantheon-carry%2F&dt=Pantheon%20Carry%20%7C%20Destiny%202%20Boss%20Gauntlet%20Boost%20%7C%20KingBoost&en=view_item&_ee=1&pr1=nmPantheon%20Carry~id22696~pr0.09~lp1~qt1~lnDestiny%202%20Boost~caDestiny%202%20Boost&_et=9&tfd=6773",
+      "status": 204,
+      "request_method": "POST",
+      "error": "Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    }
+  ]
+}
