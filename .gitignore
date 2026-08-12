@@ -1,9 +1,10 @@
 __pycache__/
 *.py[cod]
 
-batch_results/
+batch_results*/
 single_results/
 old_results/
+pause_batch.txt
 
 *.xlsx
 *.xls

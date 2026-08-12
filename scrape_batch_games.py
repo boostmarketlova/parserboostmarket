@@ -67,6 +67,15 @@ def append_status(path: Path, row: dict[str, object]) -> None:
         writer.writerow(row)
 
 
+def wait_if_paused(pause_file: Path, poll_seconds: float) -> None:
+    if not pause_file.exists():
+        return
+    print(f"Paused: {pause_file} exists. Delete it to continue.", flush=True)
+    while pause_file.exists():
+        time.sleep(max(1.0, poll_seconds))
+    print("Pause released. Continuing batch.", flush=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Sequential batch runner for Kingboost game URLs")
     parser.add_argument("--urls-file", required=True, help="TXT file with one game URL per line")
@@ -76,6 +85,11 @@ def main() -> None:
     parser.add_argument("--scroll-wait", type=int, default=900)
     parser.add_argument("--timeout", type=int, default=1800)
     parser.add_argument("--retries", type=int, default=2)
+    parser.add_argument("--max-service-seconds", type=float, default=240.0)
+    parser.add_argument("--pause-file", default="pause_batch.txt")
+    parser.add_argument("--pause-poll", type=float, default=5.0)
+    parser.add_argument("--start-at", type=int, default=1, help="1-based URL index to start from")
+    parser.add_argument("--stop-after", type=int, help="Stop after this 1-based URL index")
     parser.add_argument("--service-limit", type=int)
     parser.add_argument("--discover-only", action="store_true")
     parser.add_argument("--no-headless", action="store_true")
@@ -84,6 +98,7 @@ def main() -> None:
     urls_file = Path(args.urls_file)
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
+    pause_file = Path(args.pause_file)
 
     urls = read_urls(urls_file)
     if not urls:
@@ -93,6 +108,10 @@ def main() -> None:
     scraper_path = Path(__file__).with_name("scrape_game_deep.py")
 
     for index, url in enumerate(urls, 1):
+        if index < args.start_at:
+            continue
+        if args.stop_after and index > args.stop_after:
+            break
         slug = slug_from_url(url)
         output_path = unique_path(output_dir, f"{index:03d}_{slug}", ".xlsx")
         log_path = output_path.with_suffix(".log")
@@ -117,6 +136,8 @@ def main() -> None:
             str(args.timeout),
             "--retries",
             str(args.retries),
+            "--max-service-seconds",
+            str(args.max_service_seconds),
         ]
         if args.service_limit:
             command.extend(["--service-limit", str(args.service_limit)])
@@ -151,6 +172,7 @@ def main() -> None:
         )
 
         print(f"[{index}/{len(urls)}] {status.upper()} in {duration}s -> {output_path}", flush=True)
+        wait_if_paused(pause_file, args.pause_poll)
         if index < len(urls):
             time.sleep(max(0, args.delay_between_games))
 

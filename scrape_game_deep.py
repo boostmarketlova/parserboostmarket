@@ -9,7 +9,7 @@ import sys
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import pandas as pd
 from openpyxl.styles import Alignment, Font, PatternFill
@@ -27,6 +27,7 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
 )
 CALCULATOR_SELECTOR = "#productOptions"
+SERVICE_CARD_SELECTOR = "a.product_item[href], .product_item a[href]"
 TOTAL_SELECTOR = (
     "#productOptions .product_sidebar_price .price-new, "
     "#productOptions .price-js-selector .price-new, "
@@ -158,17 +159,129 @@ def card_price(container: Locator) -> str:
     return clean_text(match.group(0)) if match else ""
 
 
-def load_all_services(page: Page, scroll_wait_ms: int) -> None:
+def page_diagnostics(page: Page) -> str:
+    try:
+        body = clean_text(page.locator("body").inner_text(timeout=3_000))
+    except Exception:
+        body = ""
+    cloudflare = "yes" if "security verification" in body.lower() or "cloudflare" in body.lower() else "no"
+    return f"url={page.url}; title={clean_text(page.title())}; cloudflare={cloudflare}; body={body[:180]}"
+
+
+def service_card_count(page: Page) -> int:
+    return page.locator(SERVICE_CARD_SELECTOR).evaluate_all(
+        """
+        elements => {
+          const urls = new Set();
+          for (const el of elements) {
+            const href = el.href || el.getAttribute('href') || '';
+            if (href) urls.add(href);
+          }
+          return urls.size;
+        }
+        """
+    )
+
+
+def extract_service_cards(page: Page, base_url: str) -> List[Dict[str, str]]:
+    cards = page.locator(SERVICE_CARD_SELECTOR).evaluate_all(
+        """
+        elements => {
+          const clean = value => (value || '').replace(/\\s+/g, ' ').trim();
+          const priceRe = /[€$£]\\s*[0-9][0-9\\s.,]*/;
+          const byHref = new Map();
+          for (const link of elements) {
+            const href = link.href || link.getAttribute('href') || '';
+            if (!href || byHref.has(href)) continue;
+            const card = link.closest('.product_item, .product-layout, .product-card, article') || link;
+            const titleNode = card.querySelector('.product-name, .product_title, .product-title, h3, h2') || link;
+            const rawTitle = clean(titleNode.textContent);
+            const cardText = clean(card.textContent);
+            const priceNode = card.querySelector('.price-new, .product-price, .price');
+            const priceText = clean(priceNode?.textContent || (cardText.match(priceRe) || [''])[0]);
+            byHref.set(href, {
+              href,
+              service_name: rawTitle || clean(link.textContent).split(' Buy Now')[0] || 'Service',
+              base_price: priceText
+            });
+          }
+          return Array.from(byHref.values());
+        }
+        """
+    )
+    for card in cards:
+        card["href"] = urljoin(base_url, card["href"])
+        card["service_name"] = clean_text(card.get("service_name"))
+        card["base_price"] = clean_text(card.get("base_price"))
+    return cards
+
+
+def page_number(url: str) -> int:
+    try:
+        value = parse_qs(urlparse(url).query).get("page", ["1"])[0]
+        return int(value)
+    except Exception:
+        return 1
+
+
+def next_pagination_url(page: Page, current_url: str, visited: set[str]) -> Optional[str]:
+    current_page = page_number(current_url)
+    candidates = page.locator('a[href*="page="]').evaluate_all(
+        """
+        elements => elements.map(a => a.href || a.getAttribute('href') || '').filter(Boolean)
+        """
+    )
+    next_urls = []
+    for href in candidates:
+        absolute = urljoin(current_url, href)
+        normalized = absolute.rstrip("/")
+        if normalized in visited:
+            continue
+        number = page_number(absolute)
+        if number > current_page:
+            next_urls.append((number, absolute))
+    if not next_urls:
+        return None
+    return sorted(next_urls, key=lambda item: item[0])[0][1]
+
+
+def load_all_services(page: Page, scroll_wait_ms: int) -> int:
     previous = -1
     stable_rounds = 0
-    for _ in range(80):
-        count = page.locator("a.product_item").count()
+    for round_index in range(120):
+        count = service_card_count(page)
         stable_rounds = stable_rounds + 1 if count == previous else 0
-        if stable_rounds >= 3:
-            return
+        if stable_rounds >= 5:
+            return count
         previous = count
-        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.evaluate(
+            """
+            ({roundIndex}) => {
+              const max = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+              const step = Math.max(600, Math.floor(window.innerHeight * 0.85));
+              const next = Math.min(max, roundIndex * step);
+              window.scrollTo(0, next);
+            }
+            """,
+            {"roundIndex": round_index + 1},
+        )
         page.wait_for_timeout(scroll_wait_ms)
+    return service_card_count(page)
+
+
+def wait_for_service_cards(page: Page, timeout_ms: int) -> None:
+    deadline = time.monotonic() + timeout_ms / 1000
+    last_count = 0
+    while time.monotonic() < deadline:
+        try:
+            last_count = service_card_count(page)
+            if last_count:
+                return
+        except Exception:
+            pass
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(500)
+    raise TimeoutError(f"Service cards did not load; count={last_count}; {page_diagnostics(page)}")
 
 
 def collect_category_services(
@@ -177,36 +290,62 @@ def collect_category_services(
     services_by_url: Dict[str, Dict[str, Any]],
     scroll_wait_ms: int,
 ) -> None:
-    page.wait_for_selector("a.product_item", state="attached", timeout=30_000)
-    load_all_services(page, scroll_wait_ms)
-
     category_urls = set()
-    cards = page.locator("a.product_item")
-    for index in range(cards.count()):
-        card = cards.nth(index)
-        href = card.get_attribute("href")
-        if not href:
-            continue
-        service_url = urljoin(category["category_url"], href)
-        category_urls.add(service_url)
-        service = services_by_url.setdefault(
-            service_url,
-            {
-                "order": len(services_by_url) + 1,
-                "service_name": option_label(card, card.inner_text()),
-                "base_price": card_price(card),
-                "categories": [],
-                "service_url": service_url,
-            },
+    visited_pages: set[str] = set()
+    while True:
+        visited_pages.add(page.url.rstrip("/"))
+        try:
+            wait_for_service_cards(page, 45_000)
+            total_cards = load_all_services(page, scroll_wait_ms)
+            cards = extract_service_cards(page, category["category_url"])
+        except Exception as exc:
+            if category_urls:
+                print(f"  WARN: pagination stopped after {len(category_urls)} services: {exc}", flush=True)
+                break
+            raise
+        print(
+            f"  page {page_number(page.url)} cards: {len(cards)} unique links after lazy-load count={total_cards}",
+            flush=True,
         )
-        if category["category_name"] not in service["categories"]:
-            service["categories"].append(category["category_name"])
+        if cards:
+            preview = ", ".join(card["service_name"] for card in cards[:3])
+            tail = cards[-1]["service_name"]
+            print(f"  preview: {preview}; last: {tail}", flush=True)
+
+        for card in cards:
+            service_url = card["href"]
+            category_urls.add(service_url)
+            service = services_by_url.setdefault(
+                service_url,
+                {
+                    "order": len(services_by_url) + 1,
+                    "service_name": card["service_name"],
+                    "base_price": card["base_price"],
+                    "categories": [],
+                    "service_url": service_url,
+                },
+            )
+            if category["category_name"] not in service["categories"]:
+                service["categories"].append(category["category_name"])
+
+        next_url = next_pagination_url(page, page.url, visited_pages)
+        if not next_url:
+            break
+        print(f"  pagination -> {next_url}", flush=True)
+        try:
+            page.goto(next_url, wait_until="domcontentloaded", timeout=60_000)
+        except Exception as exc:
+            print(f"  WARN: pagination navigation failed: {exc}", flush=True)
+            break
     category["services_count"] = len(category_urls)
 
 
 def discover_game(browser: Browser, page: Page, game_url: str, scroll_wait_ms: int) -> tuple[List[Dict], List[Dict]]:
     page.goto(game_url, wait_until="domcontentloaded", timeout=60_000)
-    page.wait_for_selector(".zmenu-button, a.product_item", state="attached", timeout=45_000)
+    try:
+        page.wait_for_selector(f".zmenu-button, {SERVICE_CARD_SELECTOR}", state="attached", timeout=45_000)
+    except TimeoutError as exc:
+        raise RuntimeError(f"Game page did not expose categories or service cards: {page_diagnostics(page)}") from exc
 
     categories: List[Dict[str, Any]] = []
     seen_categories = set()
@@ -231,7 +370,7 @@ def discover_game(browser: Browser, page: Page, game_url: str, scroll_wait_ms: i
         if not index and category["category_url"].rstrip("/") == game_url.rstrip("/"):
             try:
                 collect_category_services(page, category, services_by_url, scroll_wait_ms)
-            except TimeoutError as exc:
+            except Exception as exc:
                 category["services_count"] = 0
                 print(f"  WARN: category skipped, service cards did not load: {exc}", flush=True)
             continue
@@ -242,7 +381,7 @@ def discover_game(browser: Browser, page: Page, game_url: str, scroll_wait_ms: i
             category_page.goto(category["category_url"], wait_until="domcontentloaded", timeout=60_000)
             try:
                 collect_category_services(category_page, category, services_by_url, scroll_wait_ms)
-            except TimeoutError as exc:
+            except Exception as exc:
                 category["services_count"] = 0
                 print(f"  WARN: category skipped, service cards did not load: {exc}", flush=True)
         finally:
@@ -390,7 +529,12 @@ def restore_and_verify(page: Page, action, base_total: str, service_url: str, ti
         return False
 
 
-def scrape_calculator(page: Page, service: Dict[str, Any], timeout_ms: int) -> List[Dict[str, Any]]:
+def service_time_exceeded(started_at: float, max_seconds: float) -> bool:
+    return max_seconds > 0 and (time.monotonic() - started_at) > max_seconds
+
+
+def scrape_calculator(page: Page, service: Dict[str, Any], timeout_ms: int, max_service_seconds: float) -> List[Dict[str, Any]]:
+    started_at = time.monotonic()
     page.goto(service["service_url"], wait_until="domcontentloaded", timeout=60_000)
     page.wait_for_selector(CALCULATOR_SELECTOR, state="attached", timeout=20_000)
     base_total = wait_for_total_render(page)
@@ -399,6 +543,7 @@ def scrape_calculator(page: Page, service: Dict[str, Any], timeout_ms: int) -> L
         service["service_name"] = clean_text(page.locator("h1").first.inner_text()) or service["service_name"]
     service["base_price"] = base_total
     controls = snapshot_controls(page)
+    print(f"  calculator controls: {len(controls)}", flush=True)
     rows: List[Dict[str, Any]] = []
 
     def add_row(control: Dict[str, Any], name: str, is_default: bool, modifier: str) -> None:
@@ -414,12 +559,18 @@ def scrape_calculator(page: Page, service: Dict[str, Any], timeout_ms: int) -> L
         )
 
     for control in controls:
+        if service_time_exceeded(started_at, max_service_seconds):
+            print(f"  WARN: service time limit reached after {len(rows)} calculator rows", flush=True)
+            return rows
         kind = control["field_type"]
         if kind in {"radio", "checkbox"}:
             default_choice = next((choice for choice in control["choices"] if choice["checked"]), None)
             if kind == "radio" and not default_choice:
                 add_row(control, "None selected", True, "Base")
             for choice in control["choices"]:
+                if service_time_exceeded(started_at, max_service_seconds):
+                    print(f"  WARN: service time limit reached after {len(rows)} calculator rows", flush=True)
+                    return rows
                 if choice["checked"]:
                     add_row(control, choice["label"], True, "Base")
                     continue
@@ -444,6 +595,9 @@ def scrape_calculator(page: Page, service: Dict[str, Any], timeout_ms: int) -> L
             selector = input_selector(element)
             default = next((choice for choice in control["choices"] if choice["selected"]), None)
             for choice in control["choices"]:
+                if service_time_exceeded(started_at, max_service_seconds):
+                    print(f"  WARN: service time limit reached after {len(rows)} calculator rows", flush=True)
+                    return rows
                 if choice["selected"]:
                     add_row(control, choice["label"], True, "Base")
                     continue
@@ -521,6 +675,7 @@ def main() -> None:
     parser.add_argument("--scroll-wait", type=int, default=900, help="Lazy-load wait in milliseconds")
     parser.add_argument("--timeout", type=int, default=1800, help="Price-change wait in milliseconds")
     parser.add_argument("--retries", type=int, default=2, help="Retries per service page")
+    parser.add_argument("--max-service-seconds", type=float, default=240.0)
     parser.add_argument("--service-limit", type=int)
     parser.add_argument("--discover-only", action="store_true")
     parser.add_argument("--no-headless", action="store_true")
@@ -546,7 +701,9 @@ def main() -> None:
                         service_context = browser.new_context(user_agent=USER_AGENT)
                         service_page = service_context.new_page()
                         try:
-                            calculator_rows.extend(scrape_calculator(service_page, service, args.timeout))
+                            calculator_rows.extend(
+                                scrape_calculator(service_page, service, args.timeout, args.max_service_seconds)
+                            )
                             last_error = None
                             break
                         except Exception as exc:
