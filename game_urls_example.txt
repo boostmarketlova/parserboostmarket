@@ -1,0 +1,4 @@
+# One Kingboost game URL per line.
+# Empty lines and lines starting with # are ignored.
+https://kingboost.net/fc-26/
+https://kingboost.net/battlefield-6/
