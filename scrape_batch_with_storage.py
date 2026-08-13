@@ -213,11 +213,94 @@ def save_to_csv(results_list: List[Dict], output_path: str):
                         })
 
     if rows:
-        with open(output_path, 'w', newline='', encoding='utf-8') as f:
+        with open(output_path, 'w', newline='', encoding='utf-8-sig') as f:
             writer = csv.DictWriter(f, fieldnames=rows[0].keys())
             writer.writeheader()
             writer.writerows(rows)
         print(f"✓ Saved to {output_path} ({len(rows)} rows)")
+
+
+def save_to_xlsx(results_list: List[Dict], output_path: str):
+    """Save option groups to a formatted Excel workbook."""
+    try:
+        import openpyxl
+        from openpyxl.styles import Font, PatternFill, Alignment
+    except ImportError:
+        print("openpyxl not installed. Install: pip install openpyxl")
+        return
+
+    rows = []
+    for service_index, result in enumerate(results_list, 1):
+        service_url = result.get("service_url", "")
+        collected_at = result.get("collected_at", "")
+        error = result.get("error")
+
+        if error:
+            rows.append([
+                service_index, service_url, "", f"ERROR: {error}", "error",
+                "", "", "", "", "", collected_at
+            ])
+            continue
+
+        for group_index, group in enumerate(result.get("option_groups", []), 1):
+            group_title = group.get("title", "")
+            group_type = group.get("type", "")
+            items = group.get("items", [])
+
+            if not items:
+                rows.append([
+                    service_index, service_url, group_index, group_title, group_type,
+                    "", "(no items)", "", "", "", collected_at
+                ])
+                continue
+
+            for option_index, item in enumerate(items, 1):
+                rows.append([
+                    service_index,
+                    service_url,
+                    group_index,
+                    group_title,
+                    group_type,
+                    option_index,
+                    item.get("label", ""),
+                    item.get("visible_price_text", ""),
+                    item.get("type", ""),
+                    "Yes" if item.get("default") else "No",
+                    collected_at
+                ])
+
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = "Services"
+
+    headers = [
+        "Service #", "Service URL", "Group #", "Group", "Group Type",
+        "Option #", "Option", "Price", "Option Type", "Default", "Collected At"
+    ]
+    ws.append(headers)
+
+    header_fill = PatternFill(start_color="4472C4", end_color="4472C4", fill_type="solid")
+    header_font = Font(color="FFFFFF", bold=True)
+    for cell in ws[1]:
+        cell.fill = header_fill
+        cell.font = header_font
+        cell.alignment = Alignment(horizontal="center")
+
+    for row in rows:
+        ws.append(row)
+
+    ws.freeze_panes = "A2"
+    ws.auto_filter.ref = ws.dimensions
+
+    for column in ws.columns:
+        max_length = 0
+        column_letter = column[0].column_letter
+        for cell in column:
+            max_length = max(max_length, len(str(cell.value or "")))
+        ws.column_dimensions[column_letter].width = min(max_length + 2, 60)
+
+    wb.save(output_path)
+    print(f"âœ“ Saved to {output_path} ({len(rows)} rows)")
 
 
 def init_sqlite(db_path: str):
@@ -328,6 +411,7 @@ def main():
     parser.add_argument("--delay", type=float, default=2.0, help="Delay between requests (seconds)")
     parser.add_argument("--json-lines", action="store_true", help="Export to JSON Lines")
     parser.add_argument("--csv", action="store_true", help="Export to CSV")
+    parser.add_argument("--xlsx", action="store_true", help="Export to Excel XLSX")
     parser.add_argument("--sqlite", action="store_true", help="Export to SQLite")
     parser.add_argument("--all", action="store_true", help="Export to all formats")
     
@@ -375,12 +459,14 @@ def main():
     # Export results
     print(f"\n✓ Scraped {len(urls)} pages")
     
-    export_all = args.all or (not args.json_lines and not args.csv and not args.sqlite)
+    export_all = args.all or (not args.json_lines and not args.csv and not args.xlsx and not args.sqlite)
     
     if args.json_lines or export_all:
         save_to_json_lines(all_results, f"{args.output}.jsonl")
     if args.csv or export_all:
         save_to_csv(all_results, f"{args.output}.csv")
+    if args.xlsx or export_all:
+        save_to_xlsx(all_results, f"{args.output}.xlsx")
     if args.sqlite or export_all:
         save_to_sqlite(all_results, f"{args.output}.db")
 
